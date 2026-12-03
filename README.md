@@ -114,6 +114,9 @@ If you find this project useful and would like to support its development, you c
 
 ---
 
+## Existing saves
+
+Saves are not published in the repository. If you used an older local build, copy the whole `backend/user` folder from that installation into the new one. `profiles` and `launcher_settings.json` are optional UI/per-game settings, not saves.
 ## ⚖️ License
 
 - **Launcher and packaging scripts** (this repository's Python): **MIT**.
