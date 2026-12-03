@@ -1,3 +1,6 @@
+# JB PS4Recomp - backend script.
+# Copyright (c) 2026 Jolly Baron.
+# SPDX-License-Identifier: MIT
 """Compile selected shadPS4/GoldHEN XML patches into out/patches.bin for the loader.
 
 Patch addresses are PS4 virtual addresses (eboot base 0x400000); the loader's
@@ -69,17 +72,9 @@ PATCHES_DIR=Path(__file__).resolve().parent.parent/'patches'
 # Built-in patch file per game, the app version its addresses are for and, when known, the
 # sha256 of the only eboot.bin they were checked against (another build of the same version has
 # its code elsewhere: byte writes there corrupt it).
-GAMES=[
-    # The US release (CUSA01130) ships the same eboot.bin as the EU one (same sha256): only
-    # param.sfo differs.
-    (('CUSA01113','CUSA01130'),PATCHES_DIR/'CUSA01113.xml','01.00',
-     '7c0216e8ff7254d03141e98c2df2b69f4f2259d08f2fe2754c33c5a3f137033a'),  # Gravity Rush Remastered (EU, US)
-]
+GAMES=[]
 # The same builds as plain ELF dumps: sha256 of the loaded segments (prepare.segments_sha256).
-SEGMENT_SHA256={
-    '7c0216e8ff7254d03141e98c2df2b69f4f2259d08f2fe2754c33c5a3f137033a':
-        'f83b99c223bdc6e12c15cafc0d8887ab8199b91449d131a5f95d89d951b1f19d',
-}
+SEGMENT_SHA256={}
 DMEM_RETAIL_MB=5056  # runtime_memory.c POOL_SIZE default
 
 
@@ -209,7 +204,7 @@ def main():
     p.add_argument('--patches-config',type=Path,help='patches.json: enabled/disabled external patches')
     p.add_argument('--extra',default='',help='additional patch names, separated by ";"')
     p.add_argument('--out',type=Path,default=Path(__file__).resolve().parent.parent/'out')
-    p.add_argument('--game-dir',type=Path,default=Path(os.environ.get('GOW3_GAME_DIR','../CUSA01113')))
+    p.add_argument('--game-dir',type=Path,default=Path(os.environ.get('GOW3_GAME_DIR','.')))
     a=p.parse_args()
     title=game_title_id(a.game_dir)
     profile=game_profile(title)

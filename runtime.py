@@ -1,6 +1,6 @@
 # JB PS4Recomp - paths, process control, profiles, ini.
 # Copyright (c) 2026 Jolly Baron.
-# SPDX-License-Identifier: GPL-2.0-or-later
+# SPDX-License-Identifier: MIT
 """JB PS4Recomp - paths, process control, profiles, ini."""
 import json
 import os

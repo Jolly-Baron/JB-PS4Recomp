@@ -1,6 +1,6 @@
 # JB PS4Recomp - keyboard/mouse button capture.
 # Copyright (c) 2026 Jolly Baron.
-# SPDX-License-Identifier: GPL-2.0-or-later
+# SPDX-License-Identifier: MIT
 """Capture a keyboard/mouse mapping into GOW3_KEY_MAP tokens.
 
 The parser (runtime_pad.c apply_button_map, keyboard=true) splits ',' '=' '|',

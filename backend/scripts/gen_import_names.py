@@ -1,3 +1,6 @@
+# JB PS4Recomp - backend script.
+# Copyright (c) 2026 Jolly Baron.
+# SPDX-License-Identifier: MIT
 """Add a game's imports to src/import_names.inc (NID#library -> symbol name).
 
 runtime_lookup() binds the runtime's name tables through this list, so a function the runtime

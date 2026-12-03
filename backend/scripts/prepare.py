@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+# JB PS4Recomp - backend script.
+# Copyright (c) 2026 Jolly Baron.
+# SPDX-License-Identifier: MIT
 """Inspect an already plaintext PS4 SELF; prepare a native entry-point probe.
 
 No decryption, patches to source files, third-party modules or Python dependencies.

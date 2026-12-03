@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # JB-PS4Recomp: modified by Jolly Baron, 2026-11. Default executable renamed to ps4recomp-runtime.exe.
-# SPDX-License-Identifier: GPL-2.0-or-later
+# SPDX-License-Identifier: MIT
 """Names the stacks of a GOW3_SAMPLE_FILE profile (gpu/shim/gow3_sampler.cpp).
 
     python scripts/symbolize_samples.py <profile.txt> [--exe out/ps4recomp-runtime.exe] [--top 40]

@@ -1,3 +1,6 @@
+# JB PS4Recomp - backend script.
+# Copyright (c) 2026 Jolly Baron.
+# SPDX-License-Identifier: MIT
 """Prepare explicit offline AppContent metadata; SKU is a probe setting, not a license check."""
 import argparse
 import json

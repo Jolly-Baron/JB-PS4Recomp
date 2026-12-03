@@ -1,3 +1,6 @@
+# JB PS4Recomp - backend script.
+# Copyright (c) 2026 Jolly Baron.
+# SPDX-License-Identifier: MIT
 """Link the eboot with the game's bundled system modules into one probe image.
 
 Successor of link_libc.py for several modules (default: libc.prx, then

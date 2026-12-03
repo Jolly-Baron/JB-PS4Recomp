@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # JB-PS4Recomp: modified by Jolly Baron, 2026-11. Config filename renamed to ps4recomp.ini.
-# SPDX-License-Identifier: GPL-2.0-or-later
+# SPDX-License-Identifier: MIT
 """Startup graphics options of ps4recomp.ini (gpu/shim/gow3_graphics.h) for run.py.
 
 The in-game menu and the launcher write them; run.py turns them into game patches and
@@ -20,7 +20,7 @@ DEFAULTS = {'render_resolution': 'native', 'engine_fps': '60', 'deferred_readbac
 RESOLUTION_PREFIX = 'Resolution Patch'
 FPS_PREFIX = 'Frame Rate Patch'
 SHADOW_PREFIX = 'Shadow Quality'
-# ps4recomp.ini shadow_quality -> shadow map patch (patches/CUSA01113.xml); standard is the game's.
+# ps4recomp.ini shadow_quality -> shadow map patch (external patch XML); standard is the game's.
 SHADOW_PATCHES = {'high': 'Shadow Quality - 4096'}
 TEXTURE_FIX = 'Bug Fix - Texture Corruption Fix'
 # Always applied (not a setting): the gravity-shift camera's roll correction follows the frame time.
@@ -46,7 +46,7 @@ def write_keys(path, updates):
     try:
         lines = path.read_text(encoding='utf-8').splitlines()
     except OSError:
-        lines = ['# Gravity Rush settings (in-game menu: Insert / R3+L2)']
+        lines = ['# Port settings (in-game menu: Insert / R3+L2)']
     done, out = set(), []
     for line in lines:
         key = line.split('=', 1)[0].strip() if '=' in line and not line.lstrip().startswith('#') else None

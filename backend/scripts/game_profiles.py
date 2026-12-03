@@ -1,3 +1,6 @@
+# JB PS4Recomp - backend script.
+# Copyright (c) 2026 Jolly Baron.
+# SPDX-License-Identifier: MIT
 """Per-game settings for the games this port runs (by title id in sce_sys/param.sfo).
 
 modules: bundled sce_module PRX files linked into the image (link_modules.py), in order.
@@ -5,14 +8,7 @@ env:     run.py defaults for that game (the user's own environment still wins).
 """
 from pathlib import Path
 
-PROFILES = {
-    'CUSA01113': {
-        'name': 'Gravity Rush Remastered',
-        'modules': ('libc.prx', 'libSceFios2.prx'),
-        'env': {},
-    },
-}
-PROFILES['CUSA01130'] = PROFILES['CUSA01113']  # US release: the same eboot.bin
+PROFILES = {}
 DEFAULT = {'name': None, 'modules': ('libc.prx', 'libSceFios2.prx'), 'env': {}}
 
 

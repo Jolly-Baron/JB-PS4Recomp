@@ -1,3 +1,6 @@
+# JB PS4Recomp - backend script.
+# Copyright (c) 2026 Jolly Baron.
+# SPDX-License-Identifier: MIT
 """Link the user's plaintext libc into a separate, reproducible probe image.
 
 The original boot.bin remains usable. Symbols are matched by library/module

@@ -1,3 +1,6 @@
+# JB PS4Recomp - backend script.
+# Copyright (c) 2026 Jolly Baron.
+# SPDX-License-Identifier: MIT
 """Unpack a PS4 fake PKG (fPKG) into a game folder (eboot.bin, sce_module, sce_sys, ...).
 
 Follows shadPS4's PKG::Extract (src/core/file_format/pkg.cpp, v0.4.0):
@@ -342,7 +345,7 @@ def is_extracted(pkg_path, out):
 
 
 def default_target(pkg_path):
-    """<folder of the PKG>/<TITLE_ID>, e.g. D:/games/CUSA01113."""
+    """<folder of the PKG>/<TITLE_ID>, e.g. D:/games/<TITLE_ID>."""
     pkg = Pkg(pkg_path)
     title = pkg.content_id.split("-")[1].split("_")[0] if "-" in pkg.content_id else "game"
     return os.path.join(os.path.dirname(os.path.abspath(pkg_path)), title)

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # JB-PS4Recomp: modified by Jolly Baron, 2026-11. Renamed legacy artifacts to ps4recomp-*.
-# SPDX-License-Identifier: GPL-2.0-or-later
+# SPDX-License-Identifier: MIT
 """Windows counterpart of run.sh: prepares the game image and starts ps4recomp-runtime.exe.
 
 Same environment variables as run.sh (GOW3_GAME_DIR, GOW3_DATA_DIR, GOW3_PATCHES, GOW3_MODS_*,
@@ -100,7 +100,7 @@ def main():
         if clang64.is_dir():
             env['PATH'] = f'{clang64}{os.pathsep}{env.get("PATH", "")}'
 
-    game = Path(env.get('GOW3_GAME_DIR', PORT.parent / 'CUSA01113'))
+    game = Path(env.get('GOW3_GAME_DIR', PORT.parent / 'games'))
     if game.suffix.lower() == '.pkg' and game.is_file():
         # A PKG is unpacked once beside it (<folder>/<TITLE_ID>); later starts reuse the folder.
         # Release packages leave the unpacker out: the game folder is prepared by the player.

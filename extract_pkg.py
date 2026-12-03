@@ -1,6 +1,6 @@
 # JB PS4Recomp - standalone PKG extractor.
 # Copyright (c) 2026 Jolly Baron.
-# SPDX-License-Identifier: GPL-2.0-or-later
+# SPDX-License-Identifier: MIT
 """JB PS4Recomp - extract a PS4 .pkg into a playable folder.
 
 GUI:  python extract_pkg.py
